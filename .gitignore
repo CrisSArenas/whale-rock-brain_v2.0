@@ -1,0 +1,15 @@
+# Secrets — the real allowlist + API keys live here. Never commit.
+.env
+apps/*/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Local data caches (snapshots are rebuilt at runtime / by the daily job)
+apps/*/data/price_cache/
+apps/*/data/trends_cache/
